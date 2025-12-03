@@ -1,0 +1,60 @@
+/* Container */
+.container {
+
+  width: 400px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* Input area */
+.inputArea {
+  display: flex;
+  gap: 8px;
+}
+
+.input {
+  flex: 1;
+  padding: 8px;
+}
+
+.addBtn {
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+/* List */
+.list {
+  margin-top: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Each item */
+.listItem {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  background: #f3f3f3;
+  margin-bottom: 8px;
+  border-radius: 5px;
+}
+
+/* Task text */
+.task {
+  flex: 1;
+  cursor: pointer;
+}
+
+.task.done {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Delete button */
+.deleteBtn {
+  margin-left: 10px;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  font-size: 16px;
+}
